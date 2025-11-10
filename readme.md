@@ -11,3 +11,10 @@
 - Configurar la Ruta: Edita la línea 7 del script
 - Ejecutar en la terminal:
 `python unir_csv.py`
+
+
+## Script para convertir url de fragrantica en url de imagen
+- Lee source.csv en la raíz del proyecto. Este archivo debe contener una porpiedad url con las url del perfume en fragrantica.
+- Ejecutar desde la raíz del proyecto:
+`python url_to_picture.py`
+- Escribe un nuevo archivo source_updated.csv en la raíz. Que contiene la nueva propiedad picture
