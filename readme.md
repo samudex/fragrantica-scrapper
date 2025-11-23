@@ -17,4 +17,4 @@
 - Lee source.csv en la raíz del proyecto. Este archivo debe contener una porpiedad url con las url del perfume en fragrantica.
 - Ejecutar desde la raíz del proyecto:
 `python url_to_picture.py`
-- Escribe un nuevo archivo source_updated.csv en la raíz. Que contiene la nueva propiedad picture
+- El script crea un nuevo archivo source_updated.csv en la raíz del proyecto, que contiene la nueva propiedad picture.

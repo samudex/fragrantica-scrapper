@@ -5,7 +5,7 @@ import os
 # 1. CONFIGURACIÓN
 # Cambia esta variable por la ruta de la carpeta que contiene tus archivos CSV.
 # ¡IMPORTANTE! Usa la doble barra invertida (\\) o una barra normal (/) en la ruta.
-carpeta_archivos = r"C:\Users\User\Desktop\Nueva carpeta"
+carpeta_archivos = r"C:\projects\fragrantica-scrapper\put_csv_here"
 
 # Define el nombre del archivo CSV final.
 nombre_archivo_salida = 'csv_unido_final.csv'
